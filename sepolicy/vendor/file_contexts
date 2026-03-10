@@ -89,6 +89,9 @@
 /(odm|vendor/odm|vendor|system/vendor)/bin/mtd          u:object_r:hal_mtdservice_default_exec:s0
 /(odm|vendor/odm|vendor|system/vendor)/bin/tidad        u:object_r:hal_tidaservice_default_exec:s0
 
+# Micharge
+/(vendor|system/vendor)/bin/hw/vendor.xiaomi.hardware.micharge-service-dummy u:object_r:hal_micharge_default_exec:s0
+
 # Modem
 /data/vendor/modem(/.*)?                                u:object_r:vendor_modem_data_file:s0
 

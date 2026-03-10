@@ -46,6 +46,11 @@ attribute hal_tidaservice;
 attribute hal_tidaservice_client;
 attribute hal_tidaservice_server;
 
+# Micharge
+attribute hal_micharge;
+attribute hal_micharge_server;
+attribute hal_micharge_client;
+
 # Sensors
 attribute vendor_hal_citsensorservice_xiaomi;
 attribute vendor_hal_citsensorservice_xiaomi_client;
